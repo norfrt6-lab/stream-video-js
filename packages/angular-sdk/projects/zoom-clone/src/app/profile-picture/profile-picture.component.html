@@ -2,7 +2,7 @@
   <img
     alt="participant profile picture"
     *ngIf="url; else fallbackImage"
-    src="url"
+    [src]="url"
   />
 </div>
 <ng-template #fallbackImage>
