@@ -6,6 +6,10 @@ on:
   push:
     branches:
       - main
+    paths-ignore:
+      - 'packages/react-native-sdk/docusaurus/**'
+      - 'packages/react-sdk/docusaurus/**'
+      - 'sample-apps/**'
 
 concurrency:
   group: version-and-release-${{ github.ref }}
