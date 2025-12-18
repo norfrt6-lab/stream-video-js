@@ -22,8 +22,6 @@ declare class AudioFilterNode
   private _isReady;
   private enabled;
   private vad_enabled;
-  private nc_enabled;
-  private ar_enabled;
   private wasmParams;
   private secondsCounterIntervalRef;
   private sessionStatsCounterIntervalRef;
@@ -47,12 +45,8 @@ declare class AudioFilterNode
   enableVAD(): void;
   disableVAD(): void;
   isVadEnabled(): boolean;
-  enableNC(): void;
-  enableAR(): void;
   getSessionStats(): void;
   getPerFrameStats(): void;
-  disableNC(): void;
-  disableAR(): void;
   isNcEnabled(): boolean;
   toggle(): void;
   dispose(): void;
